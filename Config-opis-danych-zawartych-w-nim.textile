@@ -45,8 +45,18 @@ TSPALINY = MAX6675[0]
 # zmapowanie na pinie CS=48 i z wlaczonym filtrowaniem
 TSPALINY = MAX6675[48.1]
 
+
+
+#dodanie obslugi pomiaru z czujnika SR04T-2.0 podlaczamy TX i rtx czujnika pod RX2 i tx2 na płytce Mega
+# w pole R27 modulu wstawiamy rezystor 47k
+#Jesli napiszesz w konfigu, linijke a masz czujnik poziomu paliwa to na t4 wyświetli się poziom paliwa na termometrze nr 4
+T4=SR04T[] 
+
+
 #przyklad dodania offsetu -10.0 deg do T1
 #OFFSET_T1=-100
+
+
 
 
 
