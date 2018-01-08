@@ -39,7 +39,8 @@ T1=DALLAS[2896528C0900004E]
 T2=DALLAS[28B5078C090000E6]
 
 
-# mapowanie modułu termopary. termopara max6675 nie jest podatna na uziemienie jak MAX31855. przy zakupie zawsze kupować w rurce osłonowej (bez osłony są podatne na uszkodzenie w wylocie do komina.
+#mapowanie modułu termopary. termopara max6675 nie jest podatna na uziemienie jak MAX31855. 
+#przy zakupie zawsze kupować w rurce osłonowej (bez osłony są podatne na uszkodzenie w wylocie do komina.
 #TSPALINY = MAX31855[0]
 TSPALINY = MAX6675[0]
 # zmapowanie na pinie CS=48 i z wlaczonym filtrowaniem
@@ -48,17 +49,13 @@ TSPALINY = MAX6675[48.1]
 
 
 #dodanie obslugi pomiaru z czujnika SR04T-2.0 podlaczamy TX i rtx czujnika pod RX2 i tx2 na płytce Mega
-# w pole R27 modulu wstawiamy rezystor 47k
+#w pole R27 modulu wstawiamy rezystor 47k
 #Jesli napiszesz w konfigu, linijke a masz czujnik poziomu paliwa to na t4 wyświetli się poziom paliwa na termometrze nr 4
 T4=SR04T[] 
 
 
 #przyklad dodania offsetu -10.0 deg do T1
 #OFFSET_T1=-100
-
-
-
-
 
 
 
