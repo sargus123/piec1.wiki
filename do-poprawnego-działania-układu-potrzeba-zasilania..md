@@ -1,0 +1,1 @@
+Układ na zasilaczu laboratoryjnym czy komputerze będzie działał poprawnie ale na innych zasilaczach warto dorzucić jeszcze kondensator 
