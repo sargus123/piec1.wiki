@@ -1,1 +1,1 @@
-kka
+dodatkowe opisy lucjana. 
